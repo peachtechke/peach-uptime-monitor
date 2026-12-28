@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.80%",
-    "time": 1754,
-    "timeDay": 1413,
-    "timeWeek": 1506,
-    "timeMonth": 1415,
-    "timeYear": 1867,
+    "time": 1755,
+    "timeDay": 1379,
+    "timeWeek": 1527,
+    "timeMonth": 1419,
+    "timeYear": 1869,
     "dailyMinutesDown": {
       "2026-02-09": 35,
       "2026-02-11": 40,
@@ -39,11 +39,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 837,
-    "timeDay": 793,
-    "timeWeek": 854,
-    "timeMonth": 934,
-    "timeYear": 836,
+    "time": 838,
+    "timeDay": 866,
+    "timeWeek": 867,
+    "timeMonth": 929,
+    "timeYear": 837,
     "dailyMinutesDown": {}
   },
   {
@@ -52,18 +52,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/assess.peachcars.co.ke.ico",
     "slug": "peach-assessment-tool",
     "status": "down",
-    "uptime": "18.25%",
+    "uptime": "18.22%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 796,
+    "time": 800,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 289,
+      "2026-12-28": 316,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -426,8 +427,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -442,9 +442,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 188,
-    "timeDay": 121,
-    "timeWeek": 103,
-    "timeMonth": 120,
+    "timeDay": 105,
+    "timeWeek": 108,
+    "timeMonth": 116,
     "timeYear": 189,
     "dailyMinutesDown": {
       "2026-06-06": 120,
@@ -462,11 +462,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 622,
-    "timeDay": 386,
-    "timeWeek": 682,
-    "timeMonth": 517,
-    "timeYear": 618,
+    "time": 623,
+    "timeDay": 679,
+    "timeWeek": 690,
+    "timeMonth": 528,
+    "timeYear": 619,
     "dailyMinutesDown": {
       "2026-02-16": 20
     }
@@ -483,10 +483,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 821,
-    "timeDay": 896,
-    "timeWeek": 782,
-    "timeMonth": 763,
-    "timeYear": 822,
+    "timeDay": 707,
+    "timeWeek": 787,
+    "timeMonth": 765,
+    "timeYear": 823,
     "dailyMinutesDown": {
       "2026-09-24": 250
     }
